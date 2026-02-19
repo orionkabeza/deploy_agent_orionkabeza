@@ -129,4 +129,4 @@ You can also toggle between `"run_mode": "live"` (writes alerts to log) and `"ru
 ## Video Walkthrough
 
 > 🎥 [Link to run-through video](#)  
-> *(Replace with your actual video URL before submission)*
+> [https://youtu.be/TQUgb9R1mPM](https://youtu.be/TQUgb9R1mPM)
